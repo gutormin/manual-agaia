@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGAIA — Manual de Utilização Interativo</title>
+    <meta name="description" content="Manual de Utilização do Sistema AGAIA da Secretaria Executiva da Presidência - TJGO. Um guia interativo passo a passo.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Toast Notification Area -->
+        <div id="toast-container"></div>
+
+        <!-- Sidebar / Sumário Fixo -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <span class="logo-brand">AGA<span class="logo-highlight">IA</span></span>
+                </div>
+                <div class="sidebar-subtitle">Manual de Utilização</div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="nav-item active" data-step="0">
+                        <span class="step-num">00</span>
+                        <span class="step-title">Introdução</span>
+                    </li>
+                    <li class="nav-item" data-step="1">
+                        <span class="step-num">01</span>
+                        <span class="step-title">Passo 1 — Login</span>
+                    </li>
+                    <li class="nav-item" data-step="2">
+                        <span class="step-num">02</span>
+                        <span class="step-title">Passo 2 — Verificação</span>
+                    </li>
+                    <li class="nav-item" data-step="3">
+                        <span class="step-num">03</span>
+                        <span class="step-title">Passo 3 — Dashboard</span>
+                    </li>
+                    <li class="nav-item" data-step="4">
+                        <span class="step-num">04</span>
+                        <span class="step-title">Passo 4 — Módulos</span>
+                    </li>
+                    <li class="nav-item" data-step="5">
+                        <span class="step-num">05</span>
+                        <span class="step-title">Passo 5 — Formulário</span>
+                    </li>
+                    <li class="nav-item" data-step="6">
+                        <span class="step-num">06</span>
+                        <span class="step-title">Passo 6 — Seleção PROAD</span>
+                    </li>
+                    <li class="nav-item" data-step="7">
+                        <span class="step-num">07</span>
+                        <span class="step-title">Passo 7 — Execução</span>
+                    </li>
+                    <li class="nav-item" data-step="8">
+                        <span class="step-num">08</span>
+                        <span class="step-title">Passo 8 — Processamento</span>
+                    </li>
+                    <li class="nav-item" data-step="9">
+                        <span class="step-num">09</span>
+                        <span class="step-title">Passo 9 — Resultado</span>
+                    </li>
+                    <li class="nav-item" data-step="10">
+                        <span class="step-num">10</span>
+                        <span class="step-title">Passo 10 — Zimbra</span>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="footer-info">SECEXECPRES</div>
+                <div class="footer-sub">TJGO &copy; 2026</div>
+            </div>
+        </aside>
+
+        <!-- Painel Principal de Leitura -->
+        <main class="content-panel">
+            <header class="content-header">
+                <div class="breadcrumb">
+                    <span id="breadcrumb-parent">Manual</span> / <span id="breadcrumb-current" class="active">Introdução</span>
+                </div>
+                <div class="theme-toggle-container">
+                    <!-- Tema padrão do manual é Dark institucional, permitiremos ajustar contraste -->
+                    <span class="current-date">Agosto 2026</span>
+                </div>
+            </header>
+
+            <div class="content-viewport">
+                <!-- Seção 0: Introdução -->
+                <section class="step-section active" id="section-0">
+                    <div class="section-badge">Introdução</div>
+                    <h1 class="section-title">Manual do Sistema AGAIA</h1>
+                    <div class="section-subtitle">Secretaria Executiva da Presidência — Tribunal de Justiça de Goiás</div>
+                    
+                    <div class="alert-box tip">
+                        <div class="alert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <div class="alert-content">
+                            <strong>Objetivo deste Manual:</strong> Este manual orienta os servidores da <strong>SECEXECPRES</strong> na utilização do sistema AGAIA, apresentando de forma clara cada etapa do processo, desde o acesso até a geração e envio de ofícios usando Inteligência Artificial.
+                        </div>
+                    </div>
+
+                    <p class="section-text">
+                        O manual é acompanhado por um <strong>Simulador Interativo</strong> ao lado. Siga as instruções e interaja diretamente com o simulador para aprender o fluxo operacional na prática.
+                    </p>
+
+                    <h2 class="subsection-title">Fluxo do Processo (Clique para saltar para o passo)</h2>
+                    <div class="process-flow-grid">
+                        <div class="flow-card" data-target="1">
+                            <div class="flow-card-num">01</div>
+                            <div class="flow-card-content">
+                                <h3>Login</h3>
+                                <p>Usuário e senha de rede</p>
+                            </div>
+                        </div>
+                        <div class="flow-card" data-target="2">
+                            <div class="flow-card-num">02</div>
+                            <div class="flow-card-content">
+                                <h3>Verificação</h3>
+                                <p>Código do autenticador</p>
+                            </div>
+                        </div>
+                        <div class="flow-card" data-target="3">
+                            <div class="flow-card-num">03</div>
+                            <div class="flow-card-content">
+                                <h3>Dashboard</h3>
+                                <p>Tela principal do AGAIA</p>
+                            </div>
+                        </div>
+                        <div class="flow-card" data-target="4">
+                            <div class="flow-card-num">04</div>
+                            <div class="flow-card-content">
+                                <h3>Gestão de Processos</h3>
+                                <p>Selecionar o módulo</p>
+                            </div>
+                        </div>
+                        <div class="flow-card" data-target="5">
+                            <div class="flow-card-num">05</div>
+                            <div class="flow-card-content">
+                                <h3>ExecChatAgaia</h3>
+                                <p>Preencher o formulário</p>
+                            </div>
+                        </div>
+                        <div class="flow-card" data-target="6">
+                            <div class="flow-card-num">06</div>
+                            <div class="flow-card-content">
+                                <h3>Selecionar Docs</h3>
+                                <p>Eventos do PROAD</p>
+                            </div>
+                        </div>
+                        <div class="flow-card" data-target="7">
+                            <div class="flow-card-num">07</div>
+                            <div class="flow-card-content">
+                                <h3>Executar</h3>
+                                <p>Processar pela IA</p>
+                            </div>
+                        </div>
+                        <div class="flow-card" data-target="8">
+                            <div class="flow-card-num">08</div>
+                            <div class="flow-card-content">
+                                <h3>Resultado</h3>
+                                <p>Conferir e copiar</p>
+                            </div>
+                        </div>
+                        <div class="flow-card" data-target="9">
+                            <div class="flow-card-num">09</div>
+                            <div class="flow-card-content">
+                                <h3>Zimbra</h3>
+                                <p>Colar e enviar e-mail</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="alert-box info">
+                        <div class="alert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                        </div>
+                        <div class="alert-content">
+                            As setas de cor amarela e indicações visuais no simulador guiarão suas ações interativas em cada passo.
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seção 1: Passo 1 - Login -->
+                <section class="step-section" id="section-1">
+                    <div class="section-badge">Passo 1</div>
+                    <h1 class="section-title">Tela de Login</h1>
+                    <div class="section-subtitle">Autenticação Inicial de Rede</div>
+
+                    <p class="section-text">
+                        Acesse o sistema AGAIA utilizando a sua conta corporativa.
+                    </p>
+
+                    <ol class="step-list">
+                        <li>No campo <strong>"Usuário de rede"</strong>, insira o seu login de acesso à rede do TJGO (ex: <code>gctormin</code>).</li>
+                        <li>No campo <strong>"Senha"</strong>, digite a sua senha de rede pessoal (a mesma que você utiliza para fazer login nos computadores físicos do Tribunal).</li>
+                        <li>Clique no botão azul <strong>"Entrar"</strong> para prosseguir.</li>
+                    </ol>
+                </section>
+
+                <!-- Seção 2: Passo 2 - Código de Verificação -->
+                <section class="step-section" id="section-2">
+                    <div class="section-badge">Passo 2</div>
+                    <h1 class="section-title">Código de Verificação</h1>
+                    <div class="section-subtitle">Autenticação em Duas Etapas (MFA)</div>
+
+                    <p class="section-text">
+                        Para garantir a segurança institucional das informações, o sistema exige uma segunda etapa de validação.
+                    </p>
+
+                    <ol class="step-list">
+                        <li>Abra o aplicativo <strong>Autenticador do TJGO (TJGO - AD)</strong> no seu celular cadastrado.</li>
+                        <li>Digite o código numérico gerado pelo celular no campo <strong>"Código de verificação"</strong>.</li>
+                        <li>Clique no botão azul <strong>"Entrar"</strong> para acessar o sistema.</li>
+                    </ol>
+
+                    <div class="alert-box info">
+                        <div class="alert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                        </div>
+                        <div class="alert-content">
+                            <strong>Dica:</strong> O código muda automaticamente a cada 30 segundos. Se ele expirar enquanto você digita, aguarde o aplicativo gerar um novo código. Se precisar recomeçar a identificação, clique no link <strong>"Restart login"</strong>.
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seção 3: Passo 3 - Tela Principal (Dashboard) -->
+                <section class="step-section" id="section-3">
+                    <div class="section-badge">Passo 3</div>
+                    <h1 class="section-title">Tela Principal</h1>
+                    <div class="section-subtitle">Painel Geral de Controle (Dashboard)</div>
+
+                    <p class="section-text">
+                        Após autenticar-se, você verá a tela inicial do AGAIA contendo os principais cards de serviços.
+                    </p>
+
+                    <ol class="step-list">
+                        <li>Visualize as opções de IA institucionais disponíveis para sua unidade.</li>
+                        <li>Para iniciar a geração automática de ofícios do PROAD, clique no card <strong>"Gestão e Execução de Processos"</strong>.</li>
+                    </ol>
+
+                    <div class="info-block">
+                        <strong>Cards do Dashboard:</strong>
+                        <ul>
+                            <li><strong>Gestão e Execução de Processos:</strong> Controle de fluxos e execução automatizada.</li>
+                            <li><strong>Funcionalidades AGAIA:</strong> Acesso aos utilitários gerais da plataforma.</li>
+                            <li><strong>Gestão e Colaboração de Prompts:</strong> Gerenciador colaborativo de templates de prompts.</li>
+                            <li><strong>Agentes de Execução:</strong> Execução de tarefas com agentes autônomos.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Seção 4: Passo 4 - Gestão e Execução de Processos -->
+                <section class="step-section" id="section-4">
+                    <div class="section-badge">Passo 4</div>
+                    <h1 class="section-title">Gestão de Processos</h1>
+                    <div class="section-subtitle">Painel de Módulos da Unidade</div>
+
+                    <p class="section-text">
+                        Esta área exibe as opções específicas de gestão judicial e administrativa.
+                    </p>
+
+                    <ol class="step-list">
+                        <li>Identifique o módulo que permite a execução interativa baseada em prompts da unidade.</li>
+                        <li>Clique no card <strong>"ExecChatAgaia"</strong> para iniciar o formulário e a esteira de processamento do ofício.</li>
+                    </ol>
+
+                    <div class="alert-box tip">
+                        <div class="alert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <div class="alert-content">
+                            <strong>Diferença de Módulos:</strong> Enquanto o <em>ExecAgaia</em> realiza processamentos estruturados e em lote, o <strong>ExecChatAgaia</strong> é focado na geração assistida com chat para ajustes em tempo real, sendo o mais recomendado para ofícios avulsos.
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seção 5: Passo 5 - Formulário do ExecChatAgaia -->
+                <section class="step-section" id="section-5">
+                    <div class="section-badge">Passo 5</div>
+                    <h1 class="section-title">Formulário de Execução</h1>
+                    <div class="section-subtitle">Definição dos Dados do Processo</div>
+
+                    <p class="section-text">
+                        Preencha as informações básicas para contextualizar o assistente de inteligência artificial.
+                    </p>
+
+                    <ol class="step-list">
+                        <li><strong>Área de Atuação:</strong> Selecione <strong>"Administrativa"</strong> ou <strong>"Judicial"</strong> conforme o tipo de processo. Para o nosso fluxo do PROAD, selecione <strong>Administrativa</strong>.</li>
+                        <li><strong>Número do PROAD:</strong> Digite o número completo do processo do PROAD correspondente (Exemplo: <code>202607000767614</code>).</li>
+                        <li><strong>Prompt:</strong> Selecione o prompt adequado ao assunto do PROAD na listagem de prompts homologados (ex: <em>Outros Área Administrativa - 01 - E-mail - Compensação - Plantão - Magistrados</em>). Use a barra de buscas interna do campo para filtrar e localizar com rapidez.</li>
+                        <li><strong>Entradas:</strong> Selecione a opção <strong>"Através da integração ao PROAD"</strong> para que o sistema consulte e traga os documentos automaticamente.</li>
+                    </ol>
+                </section>
+
+                <!-- Seção 6: Passo 6 - Seleção de Documentos -->
+                <section class="step-section" id="section-6">
+                    <div class="section-badge">Passo 6</div>
+                    <h1 class="section-title">Seleção de Documentos</h1>
+                    <div class="section-subtitle">Escolha de Eventos e Histórico do PROAD</div>
+
+                    <p class="section-text">
+                        Com os dados carregados da integração, marque os documentos que a IA deve utilizar como base para formular a minuta.
+                    </p>
+
+                    <ol class="step-list">
+                        <li>Observe a lista de documentos recuperados do PROAD.</li>
+                        <li>Marque a caixa de seleção <strong>(checkbox)</strong> à esquerda de cada documento relevante para o deferimento/estudo (ex: Parecer, Despacho da Presidência, Informação Técnica).</li>
+                        <li>As linhas marcadas em <strong>azul claro</strong> indicam que o sistema as pré-identificou como documentos ideais e prioritários para o tipo de prompt que você escolheu.</li>
+                    </ol>
+
+                    <div class="alert-box tip">
+                        <div class="alert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <div class="alert-content">
+                            <strong>Dica de Precisão:</strong> Evite selecionar todos os documentos do processo de forma indiscriminada. Selecionar apenas os documentos estritamente necessários resulta em um processamento mais ágil da IA e em uma minuta de ofício muito mais limpa e assertiva.
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seção 7: Passo 7 - Configurações e Execução -->
+                <section class="step-section" id="section-7">
+                    <div class="section-badge">Passo 7</div>
+                    <h1 class="section-title">Configurações e Executar</h1>
+                    <div class="section-subtitle">Opções de Ancoragem e Gatilho da IA</div>
+
+                    <p class="section-text">
+                        Inicie o processamento inteligente para formular a minuta do ofício.
+                    </p>
+
+                    <ol class="step-list">
+                        <li>Clique no botão verde <strong>"Executar"</strong> (canto inferior esquerdo) para iniciar o processamento da minuta.</li>
+                    </ol>
+                </section>
+
+                <!-- Seção 8: Passo 8 - Aguardar Processamento -->
+                <section class="step-section" id="section-8">
+                    <div class="section-badge">Passo 8</div>
+                    <h1 class="section-title">Aguardar Processamento</h1>
+                    <div class="section-subtitle">Geração de Texto pela Inteligência Artificial</div>
+
+                    <p class="section-text">
+                        A IA do AGAIA está analisando o histórico do PROAD e formulando a minuta do ofício.
+                    </p>
+
+                    <div class="alert-box warning">
+                        <div class="alert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <div class="alert-content">
+                            <strong>Aviso Importante:</strong> <strong>NÃO feche o navegador</strong> e <strong>NÃO saia da página</strong> durante o processamento. O tempo de execução varia entre 5 a 30 segundos, de acordo com o número e tamanho dos documentos selecionados.
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Seção 9: Passo 9 - Resultado Gerado -->
+                <section class="step-section" id="section-9">
+                    <div class="section-badge">Passo 9</div>
+                    <h1 class="section-title">Resultado Gerado</h1>
+                    <div class="section-subtitle">Revisão e Ações da Minuta do Ofício</div>
+
+                    <p class="section-text">
+                        O resultado gerado é exibido no painel direito <strong>"Resultado & Análise"</strong>.
+                    </p>
+
+                    <ol class="step-list">
+                        <li>Realize uma leitura atenta do texto para garantir que as informações de deferimento, nomes e dados estão corretos.</li>
+                        <li>Clique no botão <strong>"Copiar"</strong> (ou utilize o atalho de teclado <code>CTRL + C</code> selecionando o texto) para copiar a minuta para a área de transferência do seu computador.</li>
+                        <li>Caso precise de pequenos ajustes antes de copiar, você pode clicar em <strong>"Editar"</strong> para alterar o texto ali mesmo.</li>
+                    </ol>
+                </section>
+
+                <!-- Seção 10: Passo 10 - Colar no Zimbra e Enviar -->
+                <section class="step-section" id="section-10">
+                    <div class="section-badge">Passo 10</div>
+                    <h1 class="section-title">Zimbra Webmail</h1>
+                    <div class="section-subtitle">Envio da Comunicação Oficial</div>
+
+                    <p class="section-text">
+                        Envie o ofício gerado pela caixa postal oficial do gabinete no Zimbra do TJGO.
+                    </p>
+
+                    <ol class="step-list">
+                        <li>Clique dentro do corpo do e-mail e pressione o atalho <strong><code>CTRL + V</code></strong> para colar a minuta copiada do AGAIA.</li>
+                    </ol>
+
+                    <div class="alert-box important">
+                        <div class="alert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <div class="alert-content">
+                            <strong>Lembrete de Responsabilidade:</strong> O AGAIA é uma ferramenta de apoio analítico baseada em IA. A validação final do texto é obrigação e responsabilidade exclusiva do servidor responsável pelo envio.
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Navegador de Páginas Inferior -->
+            <footer class="content-footer">
+                <button class="footer-nav-btn btn-prev" disabled>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12,19 5,12 12,5"/></svg>
+                    <span>Voltar</span>
+                </button>
+                <div class="step-progress-indicator">
+                    Passo <span id="progress-current">0</span> de <span id="progress-total">10</span>
+                </div>
+                <button class="footer-nav-btn btn-next">
+                    <span>Avançar</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+                </button>
+            </footer>
+        </main>
+
+        <!-- Simulador Interativo do Sistema AGAIA -->
+        <section class="simulator-panel" aria-label="Simulador Interativo do Sistema">
+            <div class="mock-device-header">
+                <div class="device-dots">
+                    <span class="dot dot-red"></span>
+                    <span class="dot dot-yellow"></span>
+                    <span class="dot dot-green"></span>
+                </div>
+                <div class="device-actions"></div>
+            </div>
+
+            <!-- Janela Externa do Simulador -->
+            <div class="simulator-canvas">
+                <!-- Simulador Passo 0: Capa do Manual -->
+                <div class="sim-screen active" id="sim-0">
+                    <div class="capa-manual">
+                        <div class="capa-dots"></div>
+                        <div class="capa-main-content">
+                            <div class="capa-brand">SECRETARIA EXECUTIVA DA PRESIDÊNCIA</div>
+                            <div class="capa-label">MANUAL DE UTILIZAÇÃO</div>
+                            <h1 class="capa-title">AGA<span class="capa-hl">IA</span></h1>
+                            <div class="capa-deco-bar"></div>
+                            <p class="capa-desc">Assistente para Geração Automática<br>de Ofícios Usando IA</p>
+                        </div>
+                        <div class="capa-footer">
+                            <div class="capa-foot-left">
+                                <p>Secretaria Executiva da Presidência</p>
+                                <p>Tribunal de Justiça do Estado de Goiás</p>
+                            </div>
+                            <div class="capa-foot-right">
+                                <p class="capa-version">Versão 1.0</p>
+                                <p>Agosto 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 1: Tela de Login -->
+                <div class="sim-screen" id="sim-1">
+                    <div class="login-wrapper">
+                        <div class="login-left-panel">
+                            <div class="login-logo">AGA<span class="login-logo-hl">IA</span></div>
+                            <div class="login-logo-sub">ASSISTENTE PARA GERAÇÃO AUTOMÁTICA DE RELATÓRIOS USANDO IA</div>
+                        </div>
+                        <div class="login-right-panel">
+                            <div class="prod-badge">AMBIENTE PRODUÇÃO</div>
+                            <form id="sim-login-form" onsubmit="event.preventDefault();">
+                                <div class="form-group">
+                                    <label for="login-username">Usuário de rede</label>
+                                    <div class="input-wrapper input-highlight" id="hint-login-username">
+                                        <input type="text" id="login-username" placeholder="seu.usuario" value="gctormin" autocomplete="off">
+                                        <span class="hint-pulse-arrow" data-text="1"></span>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="login-password">Senha</label>
+                                    <div class="input-wrapper" id="hint-login-password">
+                                        <input type="password" id="login-password" value="••••••••••••" placeholder="Senha de rede">
+                                        <span class="hint-pulse-arrow" data-text="2"></span>
+                                    </div>
+                                </div>
+                                <div class="remember-me-row">
+                                    <label><input type="checkbox"> Remember me</label>
+                                </div>
+                                <div class="button-wrapper" id="hint-login-btn">
+                                    <button class="btn-primary" type="button" id="login-submit-btn">Entrar</button>
+                                    <span class="hint-pulse-arrow" data-text="3"></span>
+                                </div>
+                            </form>
+                            <div class="login-help">
+                                <p>Problemas no login (username, password)? Ligue <strong>2202</strong>.</p>
+                                <p>Caso efetue login e não consiga acessar o sistema Agaia, entre em contato no <strong>(62) 3236-5441 (WhatsApp)</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 2: Código de Verificação -->
+                <div class="sim-screen" id="sim-2">
+                    <div class="login-wrapper">
+                        <div class="login-left-panel">
+                            <div class="login-logo">AGA<span class="login-logo-hl">IA</span></div>
+                            <div class="login-logo-sub">ASSISTENTE PARA GERAÇÃO AUTOMÁTICA DE RELATÓRIOS USANDO IA</div>
+                        </div>
+                        <div class="login-right-panel">
+                            <div class="prod-badge">AMBIENTE PRODUÇÃO</div>
+                            <div class="mfa-header">
+                                <span class="mfa-user">gctormin</span>
+                                <a href="#" class="restart-login-link" id="sim-mfa-restart">Restart login</a>
+                            </div>
+                            <form id="sim-mfa-form" onsubmit="event.preventDefault();">
+                                <div class="form-group">
+                                    <label for="mfa-code">Código de verificação</label>
+                                    <div class="input-wrapper input-highlight" id="hint-mfa-code">
+                                        <input type="text" id="mfa-code" placeholder="One time code" maxlength="6" autocomplete="off" value="842516">
+                                        <span class="hint-pulse-arrow" data-text="1"></span>
+                                    </div>
+                                </div>
+                                <div class="button-wrapper" id="hint-mfa-btn">
+                                    <button class="btn-primary" type="button" id="mfa-submit-btn">Entrar</button>
+                                    <span class="hint-pulse-arrow" data-text="2"></span>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 3: Dashboard Principal -->
+                <div class="sim-screen flex-col" id="sim-3">
+                    <div class="sim-header">
+                        <div class="sim-header-left">
+                            <div class="sim-logo-small">AGA<span class="text-yellow">IA</span></div>
+                            <div class="sim-tagline">Sua IA institucional personalizada.</div>
+                        </div>
+                        <div class="sim-header-right">
+                            <span class="sim-nav-msg">Porque inovação requer colaboração.<br><small>Sua unidade na DGP é: <strong>SECRETARIA EXECUTIVA DA PRESIDÊNCIA</strong></small></span>
+                            <div class="sim-user-status">
+                                <span class="clock-display">🕒 07:59:34</span>
+                                <button class="btn-renovar">Renovar</button>
+                                <span class="theme-select">☀️ Claro ▼</span>
+                                <button class="btn-icon">🔘</button>
+                                <button class="btn-help">❓ Ajuda</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dashboard-body">
+                        <div class="dash-title-banner">
+                            <h2>AGAIA</h2>
+                            <p>Sua IA institucional personalizada.</p>
+                        </div>
+                        <div class="dashboard-grid">
+                            <div class="dash-card card-highlight clickable" id="dash-card-gestao">
+                                <div class="dash-card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                                </div>
+                                <h3>Gestão e Execução de Processos</h3>
+                                <p>Controle e execute seus processos com eficiência</p>
+                                <span class="hint-pulse-arrow" data-text="1"></span>
+                            </div>
+                            <div class="dash-card disabled">
+                                <div class="dash-card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/><path d="m5 3 1 2.5L8.5 6 6 7 5 9.5 4 7 1.5 6 4 5.5 5 3Z" opacity="0.5"/><path d="m19 17 1 2.5 2.5.5-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1.5 1-2.5Z" opacity="0.5"/></svg>
+                                </div>
+                                <h3>Funcionalidades AGAIA</h3>
+                                <p>Acesse todas as funcionalidades da plataforma</p>
+                            </div>
+                            <div class="dash-card disabled">
+                                <div class="dash-card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                                </div>
+                                <h3>Gestão e Colaboração de Prompts</h3>
+                                <p>Gerencie e colabore seus prompts de forma eficiente.</p>
+                            </div>
+                            <div class="dash-card disabled">
+                                <div class="dash-card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B5CBE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="1"/><path d="M12 7v4"/><line x1="8" y1="16" x2="8" y2="16"/><line x1="16" y1="16" x2="16" y2="16"/><path d="M6 11V9a4 4 0 0 1 8 0v2"/></svg>
+                                </div>
+                                <h3>Agentes de Execução</h3>
+                                <p>Automatize tarefas com agentes inteligentes</p>
+                            </div>
+                        </div>
+                        <div class="dash-message-container">
+                            <span class="dash-message-badge">Mensagem da Agaia para você hoje:</span>
+                            <div class="dash-message-body">
+                                <p>Servidor(a) do TJGO, sua resiliência, ação antecipada e serviço público exemplar, em parceria com a AGAIA, edificam um Judiciário íntegro e de confiança para todos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 4: Módulos de Execução -->
+                <div class="sim-screen flex-col" id="sim-4">
+                    <div class="sim-header">
+                        <div class="sim-header-left">
+                            <div class="sim-logo-small">AGA<span class="text-yellow">IA</span></div>
+                            <div class="sim-tagline">Sua IA institucional personalizada.</div>
+                        </div>
+                        <div class="sim-header-right">
+                            <span class="sim-nav-msg">Porque inovação requer colaboração.<br><small>Sua unidade na DGP é: <strong>SECRETARIA EXECUTIVA DA PRESIDÊNCIA</strong></small></span>
+                            <div class="sim-user-status">
+                                <span class="clock-display">🕒 07:48:00</span>
+                                <button class="btn-renovar">Renovar</button>
+                                <span class="theme-select">☀️ Claro ▼</span>
+                                <button class="btn-icon">🔘</button>
+                                <button class="btn-help">❓ Ajuda</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modules-body">
+                        <div class="sim-breadcrumbs">
+                            <span class="breadcrumb-link">Início</span> / <span>Gestão e Execução de Processos</span>
+                        </div>
+                        <div class="modules-grid">
+                            <div class="module-card disabled">
+                                <div class="module-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                                </div>
+                                <h3>ExecAgaia</h3>
+                                <p>Executar um processo judicial ou administrativo</p>
+                            </div>
+                            <div class="module-card card-highlight clickable" id="module-card-execchat">
+                                <div class="module-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#E2A524" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72Z"/><path d="m14 7 3 3"/><path d="M5 6v4"/><path d="M19 14v4"/><path d="M10 2v2"/><path d="M7 8H3"/><path d="M21 16h-4"/><path d="M11 3H9"/></svg>
+                                </div>
+                                <h3>ExecChatAgaia</h3>
+                                <p>Uma nova maneira de executar um processo judicial ou administrativo</p>
+                                <span class="hint-pulse-arrow" data-text="1"></span>
+                            </div>
+                            <div class="module-card disabled">
+                                <div class="module-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2B5CBE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+                                </div>
+                                <h3>Meus Processos Judiciais</h3>
+                                <p>Acesse seus processos judiciais</p>
+                            </div>
+                            <div class="module-card disabled">
+                                <div class="module-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#28A745" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/><path d="m9 14 2 2 4-4"/></svg>
+                                </div>
+                                <h3>Meus Processos Administrativos</h3>
+                                <p>Acesse seus processos administrativos</p>
+                            </div>
+                            <div class="module-card disabled">
+                                <div class="module-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                                </div>
+                                <h3>Lista de Processos executados em Segundo Plano</h3>
+                                <p>Acompanhe execuções em segundo plano</p>
+                            </div>
+                            <div class="module-card disabled">
+                                <div class="module-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                </div>
+                                <h3>Histórico de Execução (HOJE)</h3>
+                                <p>Registros de execuções realizadas hoje</p>
+                            </div>
+                            <div class="module-card disabled">
+                                <div class="module-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="dash-card-svg"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                                </div>
+                                <h3>Estatística de uso</h3>
+                                <p>Visualize as estatísticas de uso da aplicação</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 5: Formulário ExecChatAgaia -->
+                <div class="sim-screen flex-col" id="sim-5">
+                    <div class="sim-header">
+                        <div class="sim-header-left">
+                            <div class="sim-logo-small">AGA<span class="text-yellow">IA</span></div>
+                        </div>
+                        <div class="sim-header-right">
+                            <span class="sim-nav-msg"><small>Sua unidade na DGP é: <strong>SECRETARIA EXECUTIVA DA PRESIDÊNCIA</strong></small></span>
+                            <div class="sim-user-status">
+                                <span class="clock-display">🕒 03:24:34</span>
+                                <button class="btn-renovar">Renovar</button>
+                                <button class="btn-help">❓ Ajuda</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-layout-body">
+                        <div class="sim-breadcrumbs">
+                            <span class="breadcrumb-link">Gestão e Execução de Processos</span> / <span>Execução de Prompt</span>
+                        </div>
+                        <div class="form-columns">
+                            <!-- Coluna Esquerda: Formulário -->
+                            <div class="form-col-left scrollable">
+                                <!-- Instruções Warning Box -->
+                                <div class="sim-warning-box">
+                                    <div class="sim-warning-content">
+                                        <strong>Instruções:</strong> Preencha os dados para gerar o relatório administrativo (PROAD).
+                                        <ul>
+                                            <li><strong>Número do PROAD:</strong> preencha apenas este campo processual.</li>
+                                            <li>Depois selecione o <strong>prompt</strong> e o tipo de <strong>entrada</strong> (PDF, texto ou integração ao PROAD).</li>
+                                        </ul>
+                                    </div>
+                                    <button class="sim-warning-close">✕</button>
+                                </div>
+                                
+                                <!-- Seção 1: Área de Atuação -->
+                                <div class="sim-card-section">
+                                    <div class="sim-card-section-title">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                                        <span>Área de Atuação:</span>
+                                    </div>
+                                    <div class="sim-card-section-body inline-radios" id="hint-area-atuacao" style="position: relative;">
+                                        <label class="sim-radio-label"><input type="radio" name="area-atuacao" value="judicial"> Judicial</label>
+                                        <label class="sim-radio-label input-highlight"><input type="radio" name="area-atuacao" value="administrativa" checked> Administrativa</label>
+                                        <span class="hint-pulse-arrow" data-text="1"></span>
+                                    </div>
+                                </div>
+
+                                <!-- Seção 2: Dados processuais -->
+                                <div class="sim-card-section">
+                                    <div class="sim-card-section-title">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1"/><path d="M18 8H6"/><path d="M12 2v16"/><path d="M22 8c0 4-3 6-3 6s-3-2-3-6"/><path d="M8 8c0 4-3 6-3 6s-3-2-3-6"/></svg>
+                                        <span>Dados processuais</span>
+                                    </div>
+                                    <div class="sim-card-section-body">
+                                        <div class="sim-input-group">
+                                            <label>Número do PROAD</label>
+                                            <div class="sim-input-wrapper input-highlight" id="hint-proad-number" style="position: relative;">
+                                                <input type="text" id="proad-number" placeholder="Informe o número do processo" value="">
+                                                <span class="hint-pulse-arrow" data-text="2"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Seção 3: Prompts -->
+                                <div class="sim-card-section">
+                                    <div class="sim-card-section-title">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16c0 1.1-.9 2-2 2h12a2 2 0 0 0 2-2V8l-6-6z"/><path d="M14 3v5h5"/></svg>
+                                        <span>Prompts</span>
+                                    </div>
+                                    <div class="sim-card-section-body">
+                                        <div class="sim-input-group">
+                                            <label>Prompt</label>
+                                            <input type="text" placeholder="Filtrar prompts..." style="margin-bottom: 8px;">
+                                            <div class="sim-select-wrapper input-highlight" id="hint-prompt-select" style="position: relative;">
+                                                <select id="prompt-select">
+                                                    <option value="none">-- Selecione um prompt --</option>
+                                                    <option value="compensacao">Outros Área Administrativa - 01 - E-mail - Compensação - Plantão - Magistrados</option>
+                                                    <option value="ferias">Outros Área Administrativa - 02 - E-mail - Interrupção de Férias</option>
+                                                </select>
+                                                <span class="hint-pulse-arrow" data-text="3"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Seção 4: Entradas -->
+                                <div class="sim-card-section">
+                                    <div class="sim-card-section-title">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="1"/><path d="M12 7v4"/></svg>
+                                        <span>Entradas</span>
+                                    </div>
+                                    <div class="sim-card-section-body inline-radios" id="hint-entradas" style="position: relative;">
+                                        <label class="sim-radio-label"><input type="radio" name="entrada-tipo" value="pdf"> Através de PDF</label>
+                                        <label class="sim-radio-label"><input type="radio" name="entrada-tipo" value="texto"> Através de texto Aberto</label>
+                                        <label class="sim-radio-label input-highlight"><input type="radio" name="entrada-tipo" value="integracao" id="radio-integracao"> Através da integração ao PROAD</label>
+                                        <span class="hint-pulse-arrow" data-text="4"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Coluna Direita: Resultado Vazio -->
+                            <div class="form-col-right flex-col justify-between" style="height: 100%;">
+                                <div class="flex-col" style="flex-grow: 1; overflow: hidden;">
+                                    <div class="sim-result-header">
+                                        <span class="result-title">📄 Resultado & Análise</span>
+                                        <div class="result-actions">
+                                            <button class="sim-btn disabled">Recolher formulário</button>
+                                            <button class="sim-btn disabled">Editar</button>
+                                            <button class="sim-btn disabled">Copiar</button>
+                                            <button class="sim-btn disabled">Gerar PDF</button>
+                                        </div>
+                                    </div>
+                                    <div class="sim-result-body-placeholder" style="flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px;">
+                                        <h3 style="color:#64748b; font-size: 16px; margin-bottom: 8px;">Aguardando Execução</h3>
+                                        <p style="font-size: 11.5px; color:#94a3b8;">Preencha os dados e execute o processo ao lado para gerar o relatório.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- ChatAgaia inativo no rodapé -->
+                                <div class="chat-sim-container disabled" style="height: 90px; border-top: 1px solid var(--color-border); flex-shrink: 0; padding: 8px; display: flex; flex-direction: column; justify-content: space-between;">
+                                    <div class="result-title" style="font-size: 11px; color:#64748b; font-weight:600; margin-bottom: 4px;">ChatAgaia</div>
+                                    <div class="chat-input-row" style="margin-top: 0; padding-top: 0; border-top: none;">
+                                        <input type="text" placeholder="Execute um processo para habilitar o chat..." disabled style="flex-grow: 1; height: 28px; font-size: 11px; border-radius: 14px; border: 1px solid var(--color-border); padding: 0 10px;">
+                                        <button class="btn-chat-send" disabled style="width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">➔</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 6: Seleção de Documentos PROAD -->
+                <div class="sim-screen flex-col" id="sim-6">
+                    <div class="sim-header">
+                        <div class="sim-header-left">
+                            <div class="sim-logo-small">AGA<span class="text-yellow">IA</span></div>
+                        </div>
+                        <div class="sim-header-right">
+                            <span class="sim-nav-msg"><small>Sua unidade na DGP é: <strong>SECRETARIA EXECUTIVA DA PRESIDÊNCIA</strong></small></span>
+                            <div class="sim-user-status">
+                                <span class="clock-display">🕒 03:23:13</span>
+                                <button class="btn-renovar">Renovar</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-layout-body">
+                        <div class="sim-breadcrumbs">
+                            <span class="breadcrumb-link">Gestão e Execução de Processos</span> / <span>Seleção de Documentos</span>
+                        </div>
+                        <div class="form-columns">
+                            <!-- Coluna Esquerda: Formulário com Tabela de Documentos -->
+                            <div class="form-col-left scrollable">
+                                <div class="form-section-title">Documentos Recuperados do PROAD</div>
+                                
+                                <div class="docs-table-container input-highlight" id="hint-docs-table">
+                                    <table class="docs-table">
+                                        <thead>
+                                            <tr>
+                                                <th width="40">Sel.</th>
+                                                <th width="150">Dados</th>
+                                                <th>Documento</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><input type="checkbox"></td>
+                                                <td><small>30/07/2026 18:28<br>id_proc: 13398040</small></td>
+                                                <td><strong>DIÁRIO OFICIAL</strong><br><small>Documento: DJ 5567 2025 - Exercício 2026<br><span class="text-muted">FERNANDO RIBEIRO FERNANDES</span></small></td>
+                                            </tr>
+                                            <tr>
+                                                <td><input type="checkbox"></td>
+                                                <td><small>30/07/2026 18:28<br>id_proc: 13398047</small></td>
+                                                <td><strong>CERTIDÃO</strong><br><small>Documento: Certidão Compensação - Dra. Coraci Pereira da Silva<br><span class="text-muted">FERNANDO RIBEIRO FERNANDES</span></small></td>
+                                            </tr>
+                                            <tr>
+                                                <td><input type="checkbox"></td>
+                                                <td><small>30/07/2026 18:28<br>id_proc: 13398051</small></td>
+                                                <td><strong>INFORMAÇÃO</strong><br><small>Documento: Inf. de Compensação DCIFM - Dra. Coraci Pereira da Silva<br><span class="text-muted">FERNANDO RIBEIRO FERNANDES</span></small></td>
+                                            </tr>
+                                            <!-- Linhas sugeridas (destaque azul) -->
+                                            <tr class="row-suggested row-suggested-selected">
+                                                <td><input type="checkbox" id="chk-doc-parecer" checked></td>
+                                                <td><small>04/08/2026 00:00<br>id_proc: 13416348</small></td>
+                                                <td><strong>PARECER</strong><br><small>Documento: Parecer - Compensação - Dra. Coraci Pereira - Proad n. 767614<br><span class="text-green font-bold">MARINA CARDOSO BUCHDID</span></small></td>
+                                            </tr>
+                                            <tr class="row-suggested row-suggested-selected">
+                                                <td><input type="checkbox" id="chk-doc-despacho" checked></td>
+                                                <td><small>05/08/2026 00:00<br>id_proc: 13424014</small></td>
+                                                <td><strong>DESPACHO - PRESIDÊNCIA</strong><br><small>Documento: DESPACHO PRESIDENTE<br><span class="text-green font-bold">GERALDO LEANDRO SANTANA CRISPIM (Gestor)</span></small></td>
+                                            </tr>
+                                            <tr>
+                                                <td><input type="checkbox"></td>
+                                                <td><small>05/08/2026 18:56<br>id_proc: 13429292</small></td>
+                                                <td><strong>ANEXO</strong><br><small>Documento: SecExecPres - Comprovante de Cientificação - E-mail e malote digital - PROAD nº 767614<br><span class="text-muted">Valéria Sabino de Sousa</span></small></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            
+                            <!-- Coluna Direita: Resultado Vazio -->
+                            <div class="form-col-right flex-col justify-between" style="height: 100%;">
+                                <div class="flex-col" style="flex-grow: 1; overflow: hidden;">
+                                    <div class="sim-result-header">
+                                        <span class="result-title">📄 Resultado & Análise</span>
+                                    </div>
+                                    <div class="sim-result-body-placeholder" style="flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px;">
+                                        <h3 style="color:#64748b; font-size: 16px; margin-bottom: 8px;">Aguardando Execução</h3>
+                                        <p style="font-size: 11.5px; color:#94a3b8;">Selecione os documentos recomendados na tabela ao lado para habilitar a execução...</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- ChatAgaia inativo no rodapé -->
+                                <div class="chat-sim-container disabled" style="height: 90px; border-top: 1px solid var(--color-border); flex-shrink: 0; padding: 8px; display: flex; flex-direction: column; justify-content: space-between;">
+                                    <div class="result-title" style="font-size: 11px; color:#64748b; font-weight:600; margin-bottom: 4px;">ChatAgaia</div>
+                                    <div class="chat-input-row" style="margin-top: 0; padding-top: 0; border-top: none;">
+                                        <input type="text" placeholder="Execute um processo para habilitar o chat..." disabled style="flex-grow: 1; height: 28px; font-size: 11px; border-radius: 14px; border: 1px solid var(--color-border); padding: 0 10px;">
+                                        <button class="btn-chat-send" disabled style="width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">➔</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 7: Configurações e Executar -->
+                <div class="sim-screen flex-col" id="sim-7">
+                    <div class="sim-header">
+                        <div class="sim-header-left">
+                            <div class="sim-logo-small">AGA<span class="text-yellow">IA</span></div>
+                        </div>
+                        <div class="sim-header-right">
+                            <span class="sim-nav-msg"><small>Sua unidade na DGP é: <strong>SECRETARIA EXECUTIVA DA PRESIDÊNCIA</strong></small></span>
+                        </div>
+                    </div>
+                    <div class="form-layout-body">
+                        <div class="form-columns">
+                            <!-- Coluna Esquerda: Rodapé do Form com Configurações e Executar -->
+                            <div class="form-col-left scrollable flex-col justify-between">
+                                <div>
+                                    <!-- Bases para Ancoragem -->
+                                    <div class="sim-card-section">
+                                        <div class="sim-card-section-title">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/></svg>
+                                            <span>Bases para ancoragem</span>
+                                        </div>
+                                        <div class="sim-card-section-body">
+                                            <div class="toggle-group">
+                                                <label class="toggle-switch">
+                                                    <input type="checkbox">
+                                                    <span class="toggle-slider"></span>
+                                                </label>
+                                                <span class="toggle-label">Deseja ancorar algum template da NuvemAGAIA para formatar o resultado?</span>
+                                            </div>
+                                            <div class="toggle-group">
+                                                <label class="toggle-switch">
+                                                    <input type="checkbox">
+                                                    <span class="toggle-slider"></span>
+                                                </label>
+                                                <span class="toggle-label">Inserir informações adicionais acopladas ao prompt?</span>
+                                            </div>
+                                            <div class="toggle-group">
+                                                <label class="toggle-switch">
+                                                    <input type="checkbox">
+                                                    <span class="toggle-slider"></span>
+                                                </label>
+                                                <span class="toggle-label">Deseja ancorar alguma das cinco últimas consultas do JurisAGAIA?</span>
+                                            </div>
+                                            <div class="toggle-group">
+                                                <label class="toggle-switch">
+                                                    <input type="checkbox">
+                                                    <span class="toggle-slider"></span>
+                                                </label>
+                                                <span class="toggle-label">Deseja ancorar alguma das cinco últimas consultas do RegisAGAIA?</span>
+                                            </div>
+                                            <div class="toggle-group">
+                                                <label class="toggle-switch">
+                                                    <input type="checkbox">
+                                                    <span class="toggle-slider"></span>
+                                                </label>
+                                                <span class="toggle-label">Deseja ancorar algum documento do tipo 'Documento para Ancoragem' da NuvemAGAIA?</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Modelo da IA -->
+                                    <div class="sim-card-section">
+                                        <div class="sim-card-section-title">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="1"/><path d="M12 7v4"/></svg>
+                                            <span>Modelo da IA</span>
+                                        </div>
+                                        <div class="sim-card-section-body">
+                                            <div class="sim-input-group">
+                                                <select class="sim-select-dark">
+                                                    <option>Gemini 3.1 Pro (preview) - alta capacidade de contexto para ExecAgaia/ExecChatAgaia</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="execution-trigger-area input-highlight" id="hint-executar-btn">
+                                    <button class="btn-execute" id="btn-trigger-executar">
+                                        <span class="btn-execute-icon">⚡</span> Executar
+                                    </button>
+                                    <span class="hint-pulse-arrow" data-text="1"></span>
+                                </div>
+                            </div>
+                            
+                            <!-- Coluna Direita: Resultado Vazio e Chat inativo -->
+                            <div class="form-col-right flex-col justify-between" style="height: 100%;">
+                                <div class="flex-col" style="flex-grow: 1; overflow: hidden;">
+                                    <div class="sim-result-header">
+                                        <span class="result-title">📄 Resultado & Análise</span>
+                                        <div class="result-actions">
+                                            <button class="sim-btn disabled">Recolher formulário</button>
+                                            <button class="sim-btn disabled">Editar</button>
+                                            <button class="sim-btn disabled">Copiar</button>
+                                            <button class="sim-btn disabled">Gerar PDF</button>
+                                        </div>
+                                    </div>
+                                    <div class="sim-result-body-placeholder" style="flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px;">
+                                        <h3 style="color:#64748b; font-size: 16px; margin-bottom: 8px;">Aguardando Execução</h3>
+                                        <p style="font-size: 11.5px; color:#94a3b8;">Execute o processo ao lado para habilitar a geração de documentos...</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- ChatAgaia inativo no rodapé -->
+                                <div class="chat-sim-container disabled" style="height: 90px; border-top: 1px solid var(--color-border); flex-shrink: 0; padding: 8px; display: flex; flex-direction: column; justify-content: space-between;">
+                                    <div class="result-title" style="font-size: 11px; color:#64748b; font-weight:600; margin-bottom: 4px;">ChatAgaia</div>
+                                    <div class="chat-input-row" style="margin-top: 0; padding-top: 0; border-top: none;">
+                                        <input type="text" placeholder="Execute um processo para habilitar o chat..." disabled style="flex-grow: 1; height: 28px; font-size: 11px; border-radius: 14px; border: 1px solid var(--color-border); padding: 0 10px;">
+                                        <button class="btn-chat-send" disabled style="width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">➔</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 8: Aguardar Processamento -->
+                <div class="sim-screen flex-col" id="sim-8">
+                    <!-- Overlay de Carregamento Animado -->
+                    <div class="loading-overlay">
+                        <div class="loading-box">
+                            <div class="spinner"></div>
+                            <h2>Em execução pela AGAIA...</h2>
+                            <p>Por favor, aguarde enquanto a AGAIA processa o seu prompt.</p>
+                            <div class="loading-progress-bar">
+                                <div class="progress-fill" id="sim-progress-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 9: Resultado Gerado -->
+                <div class="sim-screen flex-col" id="sim-9">
+                    <div class="sim-header">
+                        <div class="sim-header-left">
+                            <div class="sim-logo-small">AGA<span class="text-yellow">IA</span></div>
+                        </div>
+                        <div class="sim-header-right">
+                            <button class="btn-renovar">Renovar</button>
+                        </div>
+                    </div>
+                    <div class="form-layout-body">
+                        <div class="form-columns">
+                            <!-- Coluna Esquerda: Formulário Bloqueado (Exibição dos Dados do Processo) -->
+                            <div class="form-col-left scrollable">
+                                <!-- Seção 1: Área de Atuação -->
+                                <div class="sim-card-section" style="opacity: 0.85;">
+                                    <div class="sim-card-section-title">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+                                        <span>Área de Atuação:</span>
+                                    </div>
+                                    <div class="sim-card-section-body inline-radios">
+                                        <label class="sim-radio-label"><input type="radio" name="area-atuacao-s9" value="judicial" disabled> Judicial</label>
+                                        <label class="sim-radio-label"><input type="radio" name="area-atuacao-s9" value="administrativa" checked disabled> Administrativa</label>
+                                    </div>
+                                </div>
+
+                                <!-- Seção 2: Dados processuais -->
+                                <div class="sim-card-section" style="opacity: 0.85;">
+                                    <div class="sim-card-section-title">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1"/><path d="M18 8H6"/><path d="M12 2v16"/><path d="M22 8c0 4-3 6-3 6s-3-2-3-6"/><path d="M8 8c0 4-3 6-3 6s-3-2-3-6"/></svg>
+                                        <span>Dados processuais</span>
+                                    </div>
+                                    <div class="sim-card-section-body">
+                                        <div class="sim-input-group">
+                                            <label>Número do PROAD</label>
+                                            <div class="sim-input-wrapper">
+                                                <input type="text" value="202607000767614" disabled>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Seção 3: Prompts -->
+                                <div class="sim-card-section" style="opacity: 0.85;">
+                                    <div class="sim-card-section-title">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16c0 1.1-.9 2-2 2h12a2 2 0 0 0 2-2V8l-6-6z"/><path d="M14 3v5h5"/></svg>
+                                        <span>Prompts</span>
+                                    </div>
+                                    <div class="sim-card-section-body">
+                                        <div class="sim-input-group">
+                                            <label>Prompt</label>
+                                            <input type="text" placeholder="Filtrar prompts..." value="" disabled style="margin-bottom: 8px;">
+                                            <div class="sim-select-wrapper">
+                                                <select disabled>
+                                                    <option>Outros Área Administrativa - 01 - E-mail - Compensação - Plantão - Magistrados</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Seção 4: Entradas -->
+                                <div class="sim-card-section" style="opacity: 0.85;">
+                                    <div class="sim-card-section-title">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="1"/><path d="M12 7v4"/></svg>
+                                        <span>Entradas</span>
+                                    </div>
+                                    <div class="sim-card-section-body inline-radios">
+                                        <label class="sim-radio-label"><input type="radio" name="entrada-tipo-s9" value="pdf" disabled> Através de PDF</label>
+                                        <label class="sim-radio-label"><input type="radio" name="entrada-tipo-s9" value="texto" disabled> Através de texto Aberto</label>
+                                        <label class="sim-radio-label"><input type="radio" name="entrada-tipo-s9" value="integracao" checked disabled> Através da integração ao PROAD</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Coluna Direita: Minuta de Ofício Gerada -->
+                            <div class="form-col-right flex-col justify-between" style="height: 100%;">
+                                <div class="flex-col" style="flex-grow: 1; overflow: hidden; height: calc(100% - 150px);">
+                                    <div class="sim-result-header">
+                                        <span class="result-title">📄 Resultado & Análise</span>
+                                        <div class="result-actions">
+                                            <button class="sim-btn">Recolher formulário</button>
+                                            <button class="sim-btn">Editar</button>
+                                            <button class="sim-btn btn-action-highlight" id="btn-sim-copiar">
+                                                Copiar
+                                                <span class="hint-pulse-arrow" data-text="1"></span>
+                                            </button>
+                                            <button class="sim-btn">Gerar PDF</button>
+                                        </div>
+                                    </div>
+                                    <div class="sim-result-body scrollable">
+                                        <div class="oficio-minuta-text minuta-highlighted" id="oficio-text-content">A Sua Excelência a Senhora
+Doutora CORACI PEREIRA DA SILVA
+Juíza de Direito da 2ª Vara de Família e Sucessões da Comarca de Rio Verde
+Rio Verde – GO
+
+Assunto: Compensação de 3 (três) dias trabalhados em plantões judiciários, para usufruto no período de 26 a 28 de agosto de 2026.
+
+Senhora Juíza de Direito,
+
+De ordem do Presidente deste egrégio Tribunal de Justiça, Desembargador Leandro Crispim, encaminho a Vossa Excelência o inteiro teor do Despacho/Ofício proferido nos autos do PROAD nº 202607000767614, para conhecimento, solicitando que informe ao magistrado que atua em sua substituição automática sobre o decidido no despacho.
+
+Respeitosamente,
+
+ANDRYA FERREIRA BORGES QUEIROZ
+Secretária-Executiva da Presidência
+Tribunal de Justiça do Estado de Goiás</div>
+                                    </div>
+                                </div>
+                                
+                                <!-- ChatAgaia Ativo no rodapé -->
+                                <div class="chat-sim-container active" style="height: 150px; border-top: 1px solid var(--color-border); flex-shrink: 0; padding: 8px; display: flex; flex-direction: column; justify-content: space-between;">
+                                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; width: 100%;">
+                                        <span class="result-title" style="font-size: 11px; color:#64748b; font-weight:600; margin: 0;">ChatAgaia</span>
+                                        <button class="sim-btn-limpar" id="btn-sim-limpar">
+                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 10px; height: 10px; margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="m15 5 4 4"/><path d="M7.5 10.5 2 16v4h4l5.5-5.5"/><path d="m17 3-4 4 6 6 4-4z"/></svg>
+                                            <span style="vertical-align: middle;">Limpar</span>
+                                        </button>
+                                    </div>
+                                    <div class="chat-history scrollable" style="flex-grow: 1; font-size: 11px; padding: 4px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px;">
+                                        <div class="chat-bubble chat-system">
+                                            <strong>AGAIA:</strong> Minuta gerada com sucesso! Você pode usar o chat abaixo para solicitar ajustes ou refinamentos a esta minuta.
+                                        </div>
+                                    </div>
+                                    <div class="chat-input-row" style="margin-top: 4px; padding-top: 4px; border-top: 1px solid var(--color-border);">
+                                        <input type="text" placeholder="Digite uma mensagem para o ChatAgaia..." disabled style="flex-grow: 1; height: 28px; font-size: 11px; border-radius: 14px; border: 1px solid var(--color-border); padding: 0 10px;">
+                                        <button class="btn-chat-send" disabled style="width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">➔</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Simulador Passo 10: Colar no Zimbra -->
+                <div class="sim-screen flex-col" id="sim-10">
+                    <!-- Interface do Zimbra Mail -->
+                    <div class="zimbra-container">
+                        <div class="zimbra-header">
+                            <div class="zimbra-logo">Zimbra</div>
+                            <div class="zimbra-search-row">
+                                <input type="text" placeholder="Buscar no e-mail" disabled>
+                                <span class="zimbra-user">TJGO - PRES - ...Executiva ▼</span>
+                            </div>
+                        </div>
+                        <div class="zimbra-nav-bar">
+                            <span class="nav-tab">E-mail</span>
+                            <span class="nav-tab">Contatos</span>
+                            <span class="nav-tab">Agenda</span>
+                            <span class="nav-tab">Tarefas</span>
+                            <span class="nav-tab">Porta-arquivos</span>
+                            <span class="nav-tab">Preferências</span>
+                            <span class="nav-tab active">Escrever ✕</span>
+                        </div>
+                        
+                        <div class="zimbra-composer">
+                            <div class="composer-toolbar">
+                                <button class="zimbra-btn-primary" id="btn-zimbra-enviar">Enviar</button>
+                                <button class="zimbra-btn">Cancelar</button>
+                                <button class="zimbra-btn">Salvar rascunho</button>
+                                <span class="composer-sep">|</span>
+                                <button class="zimbra-btn">Opções ▼</button>
+                            </div>
+                            
+                            <div class="composer-fields">
+                                <div class="field-row">
+                                    <label>Para:</label>
+                                    <input type="text" id="zimbra-para" placeholder="" value="">
+                                </div>
+                                <div class="field-row">
+                                    <label>Cc:</label>
+                                    <input type="text" value="">
+                                </div>
+                                <div class="field-row">
+                                    <label>Assunto:</label>
+                                    <input type="text" id="zimbra-assunto" value="">
+                                </div>
+                                <div class="field-row attachments-row">
+                                    <label>Anexar:</label>
+                                    <span class="attach-desc">Dica: arraste e solte os arquivos de sua área de trabalho para adicionar anexos a esta mensagem.</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Editor de E-mail Rich Text -->
+                            <div class="composer-editor-toolbar">
+                                <span class="editor-tool">Wide ▼</span>
+                                <span class="editor-tool">11pt ▼</span>
+                                <span class="editor-tool">Parágrafo ▼</span>
+                                <span class="editor-tool font-bold">B</span>
+                                <span class="editor-tool font-italic">I</span>
+                                <span class="editor-tool font-underline">U</span>
+                                <span class="editor-tool text-strike">S</span>
+                                <span class="editor-tool font-color">A ▼</span>
+                                <span class="editor-sep">|</span>
+                                <span class="editor-tool">📋 Colar</span>
+                            </div>
+
+                            <!-- Corpo do E-mail onde o texto será colado -->
+                            <div class="composer-body-area input-highlight" id="hint-zimbra-body">
+                                <textarea class="zimbra-body-textarea" id="zimbra-email-body" placeholder="Clique aqui e pressione CTRL+V para colar o ofício copiado do AGAIA...">A Sua Excelência a Senhora
+Doutora CORACI PEREIRA DA SILVA
+Juíza de Direito da 2ª Vara de Família e Sucessões da Comarca de Rio Verde
+Rio Verde – GO
+
+Assunto: Compensação de 3 (três) dias trabalhados em plantões judiciários, para usufruto no período de 26 a 28 de agosto de 2026.
+
+Senhora Juíza de Direito,
+
+De ordem do Presidente deste egrégio Tribunal de Justiça, Desembargador Leandro Crispim, encaminho a Vossa Excelência o inteiro teor do Despacho/Ofício proferido nos autos do PROAD nº 202607000767614, para conhecimento, solicitando que informe ao magistrado que atua em sua substituição automática sobre o decidido no despacho.
+
+Respeitosamente,
+
+ANDRYA FERREIRA BORGES QUEIROZ
+Secretária-Executiva da Presidência
+Tribunal de Justiça do Estado de Goiás</textarea>
+                                <div class="zimbra-paste-helper-btn" id="btn-zimbra-paste-shortcut" style="display: none;">
+                                    ✨ Auto-colar Ofício do AGAIA
+                                </div>
+                                <span class="hint-pulse-arrow" data-text="1"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <!-- Dock de Tarefas Global no Simulador -->
+                <div class="sim-taskbar" id="global-sim-taskbar" style="display: none;">
+                    <div class="taskbar-icons">
+                        <span class="tb-icon active">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16c0 1.1-.9 2-2 2h12a2 2 0 0 0 2-2V8l-6-6z"/><path d="M14 3v5h5"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5 4 4"/><path d="M7.5 10.5 2 16v4h4l5.5-5.5"/><path d="m17 3-4 4 6 6 4-4z"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1"/><path d="M18 8H6"/><path d="M12 2v16"/><path d="M22 8c0 4-3 6-3 6s-3-2-3-6"/><path d="M8 8c0 4-3 6-3 6s-3-2-3-6"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10a5 5 0 0 0-9.5-2.18A6 6 0 1 0 7 18h11a5 5 0 0 0 0-10z"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1 0-3.12 3 3 0 0 1 0-3.88 2.5 2.5 0 0 1 0-3.12A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 0-3.12 3 3 0 0 0 0-3.88 2.5 2.5 0 0 0 0-3.12A2.5 2.5 0 0 0 14.5 2Z"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.25-2.5 3.5-2.5 3.5s2.25-1 3.5-2.5"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.25.25 2.5.75 3.5l1.75-1.75C4.25 13 4 12 4 11c0-3.87 3.13-7 7-7 1 0 2 .25 2.75.5L15.5 2.75C14.5 2.25 13.25 2 12 2Z"/><path d="M22 2s-3 3-3.5 5.5c-.25 1.5-.75 2.5-.75 2.5l-4-4s1-.5 2.5-.75C19 5 22 2 22 2Z"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="2" y1="14" x2="6" y2="14"/><line x1="10" y1="8" x2="14" y2="8"/><line x1="18" y1="16" x2="22" y2="16"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="1"/><path d="M12 7v4"/><line x1="8" y1="16" x2="8" y2="16"/><line x1="16" y1="16" x2="16" y2="16"/><path d="M6 11V9a4 4 0 0 1 8 0v2"/></svg>
+                        </span>
+                        <span class="tb-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                        </span>
+                        <span class="tb-icon notification-bell">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                            <span class="tb-badge">0</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
